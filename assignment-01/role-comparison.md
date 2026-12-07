@@ -5,3 +5,4 @@ Role-comparison
 |Business Analyst|Identify business process problems? What should improve?|Requirements|Excel, SQL, BI|Project Manager|
 |Data Scientist|Predict future trends?|Experiment, predictions|Data Warehouse, ML, SQL, Python/R|Business Stakeholders, Data Analysts|
 |Data Engineer|How to keep data reliable?|Build data pipelines|SQL, Python, APIs|Data Analysts, Data Scientists|
+|DAs and BAs both work on answering the right problem and deliver a measurable result|
