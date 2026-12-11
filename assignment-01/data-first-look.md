@@ -48,7 +48,7 @@ Format: MM/DD/YY
 A pivot table of orders per month. How many months does the data cover, and which month has the most orders?
 Please refer to the Sweet_Layer_Project - Pivot Table.
 
-Two things in the data that surprised you or that you do not yet understand.
+Two things in the data that surprised you or that you do not yet understand. \
 Many orders do not have the time of delivery mentioned; this can be an issue if the customer is not happy about the delayed delivery. 
 
 
