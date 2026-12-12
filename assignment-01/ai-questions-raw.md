@@ -1,5 +1,6 @@
-|Analytical question|	SQL tables|	Key metrics|
-|--|--|--|
+
+| Analytical question |	SQL tables|	Key metrics |
+|---|---|---|
 |Which channels acquire the most customers?|	Customers|	New customers by acquisition channel|	
 |Which channels generate the most first orders?|	Customers, Orders|	First orders by acquisition channel|	
 |Which channels generate the highest customer revenue?|	Customers, Orders, Order Items|	Revenue per customer|	
