@@ -2,4 +2,12 @@ Write two analytics requests as user stories.
 
 The owner says: "Orders are up, but profit doesn't feel like it. Customers don't seem to come back like they used to. Where should I put next year's marketing money?" 
 
-As a Sweet Layer Cake Shop owner, I want to understand the relationship between order volume, sales, and profit so that I can plan for next year's marketing budget.
+1. As a Sweet Layer Cake Shop owner, I want to understand the relationship between order volume, sales, and profit. 
+Acceptance Criterion:
+a. Number of orders: Get the correct number of completed orders for each month. In case of incomplete orders, identify the reasons. Is there an increase in the number of orders altogether? or just for a particular time frame?. 
+b. Profit: Get past sales performance and observe net sales for completed orders only. Agree on the definition of net sales and avoid any discrepancies.
+c. Customer Satisfaction: Check the reasons for poor reviews by customers ( delayed delivery, poor packaging, quality of the products)
+
+2. As a Sweet Layer Cake Shop owner, I want to get an idea of what my next year's marketing budget should be. Where should I focus?
+a. Marketing Budget: What does the past marketing budget look like? How much should the owner plan for this year's budget?
+b. Key Areas: Channels of marketing (web, SMS, app, flyers etc.). What was done last year? Should it be outsourced? 
