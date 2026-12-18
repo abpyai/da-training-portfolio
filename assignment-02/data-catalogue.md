@@ -36,35 +36,41 @@ Nulls are allowed in qty (for ex. for cancelled orders)
 
 |Column|  Structure |  Level of measurement|  Storage type|   PII|
 |---|---|---|---|---|
-|order_id|
-|customer_id|
-|order_ts|
-|channel|
-|fulfilment|
-|zone|
-|promo_code|
-|discount_amount|
-|delivery_fee|
-|status|
-|promised_at|
-|delivered_at|
+|order_id|Structured|Nominal|Integer|No
+|customer_id|Structured|Nominal|Integer|Quasi Identifier
+|order_ts|Structured|Interval|Timestamp|No
+|channel|Structured|Nominal|Text|No
+|fulfilment|Structured|Nominal|Text|No
+|zone|Structured|Nominal|Text|No
+|promo_code|Structured|Nominal|Text|No
+|discount_amount|Structured|Ratio|Decimal|No
+|delivery_fee|Structured|Nominal|Decimal|No
+|status|Structured|Nominal|Text|No
+|promised_at|Structured|Interval|Timestamp|No
+|delivered_at|Structured|Interval|Timestamp|No
+
+Nulls are allowed for channel, fulfilment, zone, promo_code, discount_amount, delivery_fee, promised_at, delivered_at
 
 4) Products.csv
 
 |Column|  Structure |  Level of measurement|  Storage type|   PII|
 |---|---|---|---|---|   
-product_id
-product_name
-category
-list_price
-unit_cost
+product_id|Structured|Nominal|Integer|No
+product_name|Structured|Nominal|Text|No
+category|Structured|Nominal|Text|No
+list_price|Structured|Nominal|Decimal|No
+unit_cost|Structured|Nominal|Decimal|No
+
+Nulls are allowed for category, list_price, unit_cost
 
 5) Reviews.csv
 
 |Column|  Structure |  Level of measurement|  Storage type|   PII|
 |---|---|---|---|---|
-review_id
-order_id
-review_date
-rating
-comment
+review_id|Structured|Nominal|Integer|No
+order_id|Structured|Nominal|Integer|No
+review_date|Structured|Nominal|Date|No
+rating|Structured|Ordinal|Integer|Quasi Identifier
+comment|Structured|Nominal|Text|Quasi Identifier
+
+Nulls are allowed for rating, comment
