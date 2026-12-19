@@ -48,6 +48,7 @@ YYYY-MM-DD HH:MM
 
 
 A pivot table of orders per month. How many months does the data cover, and which month has the most orders?
+The data covers 18 months and the busiest is December 2025 (596 orders)
 Please refer to the Sweet_Layer_Project - Pivot Table.
 
 
