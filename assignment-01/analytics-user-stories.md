@@ -10,7 +10,7 @@ b. Profit: Get past sales performance and observe net sales for completed orders
 c. Customer Satisfaction: Check the reasons for poor reviews by customers ( delayed delivery, poor packaging, quality of the products)
 
 2. As a Sweet Layer Cake Shop owner, I want to get an idea of what my next year's marketing budget should be so that I understand which areas to focus. \
-a. Marketing Budget: What does the past marketing budget look like? How much should the owner plan for this year's budget? \
-b. Key Areas: Channels of marketing (web, SMS, app, flyers etc.). What was done last year? Should it be outsourced?
+a. Acquisition channel: What acquisition channel holds the maximum customers? Did last marketing campaigns help in terms of sales? \
+b. Key Areas: Channels of marketing (web, SMS, app, flyers etc.). What was done last year? Should it be outsourced? \
 c. Customer retention: Identify customer purchasing frequency, did it improve after marketing campaigns?
 
